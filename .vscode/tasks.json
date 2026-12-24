@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Debug (Windows)",
+      "type": "shell",
+      "command": "cmake --preset windows-debug && cmake --build --preset windows-debug",
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "Build Release (Windows)",
+      "type": "shell",
+      "command": "cmake --preset windows-release && cmake --build --preset windows-release",
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "Build Debug (Linux)",
+      "type": "shell",
+      "command": "cmake --preset linux-debug && cmake --build --preset linux-debug",
+      "problemMatcher": "$gcc",
+      "group": "build"
+    },
+    {
+      "label": "Build Release (Linux)",
+      "type": "shell",
+      "command": "cmake --preset linux-release && cmake --build --preset linux-release",
+      "problemMatcher": "$gcc",
+      "group": "build"
+    }
+  ]
+}
